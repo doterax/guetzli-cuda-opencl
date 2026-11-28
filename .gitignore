@@ -41,3 +41,13 @@ output/
 
 # Misc
 performanceTest.bat
+
+# Benchmark tools (tools/benchmark): superbuild, downloaded corpus, scratch
+tools/benchmark/build/
+tools/benchmark/install/
+tools/benchmark/corpus/
+tools/benchmark/work/
+tools/benchmark/build.log
+
+# Private benchmark images (author-only, never committed)
+tools/benchmark/mycorpus/

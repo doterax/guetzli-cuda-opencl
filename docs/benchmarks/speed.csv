@@ -1,0 +1,31 @@
+image,megapixels,encoder,setting,seconds,ms_per_mp
+kodim01,0.3932,libjpeg-turbo,90,0.0168,42.8
+kodim01,0.3932,mozjpeg,90,0.1173,298.3
+kodim01,0.3932,jpegli,1,0.0263,66.9
+kodim01,0.3932,guetzli (cuda),90,1.0953,2785.5
+kodim01,0.3932,guetzli (c),90,11.6588,29649.9
+kodim08,0.3932,libjpeg-turbo,90,0.0167,42.4
+kodim08,0.3932,mozjpeg,90,0.1264,321.4
+kodim08,0.3932,jpegli,1,0.0249,63.4
+kodim08,0.3932,guetzli (cuda),90,1.1614,2953.6
+kodim08,0.3932,guetzli (c),90,12.1232,30830.9
+kodim13,0.3932,libjpeg-turbo,90,0.0166,42.3
+kodim13,0.3932,mozjpeg,90,0.1492,379.4
+kodim13,0.3932,jpegli,1,0.0269,68.5
+kodim13,0.3932,guetzli (cuda),90,1.0292,2617.5
+kodim13,0.3932,guetzli (c),90,10.4239,26509.3
+kodim23,0.3932,libjpeg-turbo,90,0.0146,37.1
+kodim23,0.3932,mozjpeg,90,0.0770,195.7
+kodim23,0.3932,jpegli,1,0.0200,50.8
+kodim23,0.3932,guetzli (cuda),90,1.0570,2688.1
+kodim23,0.3932,guetzli (c),90,10.8580,27613.3
+firefox_wikipedia,1.9814,libjpeg-turbo,90,0.0301,15.2
+firefox_wikipedia,1.9814,mozjpeg,90,0.3997,201.7
+firefox_wikipedia,1.9814,jpegli,1,0.0622,31.4
+firefox_wikipedia,1.9814,guetzli (cuda),90,2.4749,1249.1
+firefox_wikipedia,1.9814,guetzli (c),90,29.0417,14656.9
+gnome_files,2.7203,libjpeg-turbo,90,0.0304,11.2
+gnome_files,2.7203,mozjpeg,90,0.2646,97.3
+gnome_files,2.7203,jpegli,1,0.0677,24.9
+gnome_files,2.7203,guetzli (cuda),90,1.7832,655.5
+gnome_files,2.7203,guetzli (c),90,24.6598,9065.2
