@@ -1,0 +1,426 @@
+{
+  "comment": "Benchmark corpus. 'url' entries are downloaded by fetch_corpus.py (sha256 pinned); 'generate' entries are rendered locally with ImageMagick. Every source is lossless; fetch_corpus.py normalizes all of them to 8-bit sRGB RGB (PPM + PNG) so every encoder sees identical pixels.",
+  "categories": {
+    "photo": "Kodak Lossless True Color Image Suite (24 photos, 768x512)",
+    "screen": "Screenshots and rendered text / UI",
+    "art": "Line art, diagrams, cartoons, charts, logos",
+    "grain": "Photos with strong film-like grain (Kodak + synthetic Gaussian grain)",
+    "game-art": "Game icons/illustrations (author's own, not distributed), alpha flattened onto white",
+    "game-ui": "Mobile game UI screenshots with annotations (author's own, not distributed)",
+    "aerial": "Drone photos (author's own, not distributed), JPEG sources downscaled 4x"
+  },
+  "images": [
+    {
+      "name": "kodim01",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim01.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd"
+    },
+    {
+      "name": "kodim02",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim02.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd"
+    },
+    {
+      "name": "kodim03",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim03.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db"
+    },
+    {
+      "name": "kodim04",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim04.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "e3b946107c5d3441c022f678d0c3caf1e224d81b1604ba840a4f88e562de61aa"
+    },
+    {
+      "name": "kodim05",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim05.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53"
+    },
+    {
+      "name": "kodim06",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim06.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18"
+    },
+    {
+      "name": "kodim07",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim07.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4"
+    },
+    {
+      "name": "kodim08",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim08.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "ba23983c76b4832ee0e8af0592664756841a16779acd69f792e268fb6d13d6e7"
+    },
+    {
+      "name": "kodim09",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim09.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d"
+    },
+    {
+      "name": "kodim10",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim10.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23"
+    },
+    {
+      "name": "kodim11",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim11.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6"
+    },
+    {
+      "name": "kodim12",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim12.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980"
+    },
+    {
+      "name": "kodim13",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim13.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08"
+    },
+    {
+      "name": "kodim14",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim14.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "55a94550ff18f3246c4074fd32b77b0c74447c26b6ad274d564d999c0450ba6e"
+    },
+    {
+      "name": "kodim15",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim15.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683"
+    },
+    {
+      "name": "kodim16",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim16.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54"
+    },
+    {
+      "name": "kodim17",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim17.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b"
+    },
+    {
+      "name": "kodim18",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim18.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa"
+    },
+    {
+      "name": "kodim19",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim19.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc"
+    },
+    {
+      "name": "kodim20",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim20.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a"
+    },
+    {
+      "name": "kodim21",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim21.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "ac958597c82073f6bb65129c68f72b651db5b9efd82e11547d07350214bc268b"
+    },
+    {
+      "name": "kodim22",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim22.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29"
+    },
+    {
+      "name": "kodim23",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim23.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+    },
+    {
+      "name": "kodim24",
+      "category": "photo",
+      "url": "https://r0k.us/graphics/kodak/kodak/kodim24.png",
+      "license": "Kodak, free for unrestricted use",
+      "sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96"
+    },
+    {
+      "name": "firefox_wikipedia",
+      "category": "screen",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2026-01-18_22_04_44-Picture-in-picture_-_Wikipedia_%E2%80%94_Firefox_Developer_Edition.png",
+      "license": "CC0 (screenshot) / CC BY-SA 4.0 (page text)",
+      "page": "https://commons.wikimedia.org/wiki/File:2026-01-18_22_04_44-Picture-in-picture_-_Wikipedia_%E2%80%94_Firefox_Developer_Edition.png",
+      "sha256": "aaa010797be9c77b6dda8ddc5fea9ea5fcb715eb4679ca9c9eb1f45badc00266"
+    },
+    {
+      "name": "gnome_terminal",
+      "category": "screen",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/GNOME_Terminal_3.32_screenshot.png",
+      "license": "GPL-3.0-or-later",
+      "page": "https://commons.wikimedia.org/wiki/File:GNOME_Terminal_3.32_screenshot.png",
+      "sha256": "8e9b9be83b8fd971ba9144f75a173fe990dacaca412d4f0a753ae711735ee2b9"
+    },
+    {
+      "name": "gnome_files",
+      "category": "screen",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/GNOME_Files_47.png",
+      "license": "CC BY-SA 4.0, Nathan Hadley",
+      "page": "https://commons.wikimedia.org/wiki/File:GNOME_Files_47.png",
+      "sha256": "4000fe27e4e948343963e3ec2bd425243c1411f17a82c696bd8c692da0f0af46"
+    },
+    {
+      "name": "text_paragraph",
+      "category": "screen",
+      "generate": "text"
+    },
+    {
+      "name": "code_editor",
+      "category": "screen",
+      "generate": "code"
+    },
+    {
+      "name": "flat_ui",
+      "category": "screen",
+      "generate": "ui"
+    },
+    {
+      "name": "ups_diagram",
+      "category": "art",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Line-Interactive_UPS_Diagram.png",
+      "license": "CC BY 3.0 / GFDL 1.2+",
+      "page": "https://commons.wikimedia.org/wiki/File:Line-Interactive_UPS_Diagram.png",
+      "sha256": "828b8be5338a01a23622ab0a8cc88d39a83b7c1c666803049d69a58370800a68"
+    },
+    {
+      "name": "seat_cartoon",
+      "category": "art",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Martin_Baker_Mk-F7_suggested_colors_cartoon_%288048032999%29.png",
+      "license": "CC BY-SA 2.0, Bill Abbott",
+      "page": "https://commons.wikimedia.org/wiki/File:Martin_Baker_Mk-F7_suggested_colors_cartoon_(8048032999).png",
+      "sha256": "3dd9c2933c45c0551c2ce725cb69b157a0bca6ed04f76f08265db7c178bfbf0d"
+    },
+    {
+      "name": "blondie_comic",
+      "category": "art",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/First_Blondie_comic_strip_%281930-09-08%29.png",
+      "license": "Public domain (US)",
+      "page": "https://commons.wikimedia.org/wiki/File:First_Blondie_comic_strip_(1930-09-08).png",
+      "sha256": "6f0c4fe2cc9c57d0ae3910ae8ba26622a5dac169c218d30742570fe6802dd98a"
+    },
+    {
+      "name": "chart",
+      "category": "art",
+      "generate": "chart"
+    },
+    {
+      "name": "guetzli_logo",
+      "category": "art",
+      "generate": "logo"
+    },
+    {
+      "name": "grain_kodim05",
+      "category": "grain",
+      "generate": "grain",
+      "base": "kodim05"
+    },
+    {
+      "name": "grain_kodim13",
+      "category": "grain",
+      "generate": "grain",
+      "base": "kodim13"
+    },
+    {
+      "name": "grain_kodim19",
+      "category": "grain",
+      "generate": "grain",
+      "base": "kodim19"
+    },
+    {
+      "name": "grain_kodim23",
+      "category": "grain",
+      "generate": "grain",
+      "base": "kodim23"
+    },
+    {
+      "name": "game_castle",
+      "category": "game-art",
+      "file": "mycorpus/Castle.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_coin_1",
+      "category": "game-art",
+      "file": "mycorpus/Coin_1.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_coin_2",
+      "category": "game-art",
+      "file": "mycorpus/Coin_2.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_coin_3",
+      "category": "game-art",
+      "file": "mycorpus/Coin_3.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_coin_4",
+      "category": "game-art",
+      "file": "mycorpus/Coin_4.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_coin_5",
+      "category": "game-art",
+      "file": "mycorpus/Coin_5.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_crown",
+      "category": "game-art",
+      "file": "mycorpus/Crown.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_gift",
+      "category": "game-art",
+      "file": "mycorpus/Gift.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_goblet",
+      "category": "game-art",
+      "file": "mycorpus/Goblet.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_label",
+      "category": "game-art",
+      "file": "mycorpus/Label.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_pillow",
+      "category": "game-art",
+      "file": "mycorpus/Pillow.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_shieldfriends",
+      "category": "game-art",
+      "file": "mycorpus/ShieldFriends.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_shieldstar",
+      "category": "game-art",
+      "file": "mycorpus/ShieldStar.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_shop",
+      "category": "game-art",
+      "file": "mycorpus/Shop.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_1",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 143829.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_2",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 145153.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_3",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 145343.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_4",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 145607.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_5",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 145725.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_6",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 145927.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "game_ui_7",
+      "category": "game-ui",
+      "file": "mycorpus/Screenshot 2026-10-14 202952.png",
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "aerial_dji_0253",
+      "category": "aerial",
+      "file": "mycorpus/DJI_0253.JPG",
+      "downscale": 4,
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "aerial_dji_0268",
+      "category": "aerial",
+      "file": "mycorpus/DJI_0268.JPG",
+      "downscale": 4,
+      "license": "author's own; not distributed"
+    },
+    {
+      "name": "aerial_dji_0302",
+      "category": "aerial",
+      "file": "mycorpus/DJI_0302.JPG",
+      "downscale": 4,
+      "license": "author's own; not distributed"
+    }
+  ]
+}
