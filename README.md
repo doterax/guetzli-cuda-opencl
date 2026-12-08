@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/doterax/guetzli-cuda-opencl/actions/workflows/ci.yml/badge.svg)](https://github.com/doterax/guetzli-cuda-opencl/actions/workflows/ci.yml)
 
-GPU-accelerated JPEG encoder based on [Google Guetzli](https://github.com/google/guetzli). Guetzli generates JPEG images that are typically 20-30% smaller than libjpeg at equivalent visual quality.
+GPU-accelerated JPEG encoder based on [Google Guetzli](https://github.com/google/guetzli). Guetzli searches for the smallest standard JPEG that a perceptual model (butteraugli) rates as close enough to the original. Its output is byte-identical to Google's Guetzli; this fork only makes it faster. How it stacks up against libjpeg-turbo, MozJPEG and jpegli today: [How does it compare?](#how-does-it-compare)
 
 This fork adds **CUDA** and **OpenCL** support to dramatically speed up encoding:
 
@@ -18,6 +18,49 @@ This fork adds **CUDA** and **OpenCL** support to dramatically speed up encoding
 The binary auto-detects the best available backend at runtime. On systems
 without an NVIDIA GPU, CUDA is simply skipped — no driver required to start
 the program.
+
+## How does it compare?
+
+We measured Guetzli against libjpeg-turbo 3.0.4, MozJPEG 4.1.5 and jpegli
+(libjxl 0.11.1) on 63 images: photos, screenshots, text, line art, grainy
+photos, game art and aerial photos. Each encoder's quality setting was swept,
+and the results were compared at equal quality using three metrics. Full
+method, charts, per-image numbers and raw data:
+**[docs/benchmarks.md](docs/benchmarks.md)**. It can be reproduced with
+[`tools/benchmark`](tools/benchmark/README.md).
+
+File size relative to libjpeg-turbo at the same quality (negative = smaller,
+geometric mean over the images every encoder can reach at that quality):
+
+| Quality measured with | Images | MozJPEG | jpegli | Guetzli |
+|---|---:|---:|---:|---:|
+| ssimulacra2 = 85 (high quality) | 58 | +7% | **−14%** | +9% |
+| ssimulacra2 = 90 (near visually lossless) | 46 | +16% | **−15%** | +16% |
+| Guetzli's own butteraugli = 1.5 | 62 | +19% | **−23%** | −5% |
+
+| Encoder | Encode time per megapixel |
+|---|---:|
+| libjpeg-turbo | 40 ms |
+| jpegli | 57 ms |
+| MozJPEG | 250 ms |
+| Guetzli, this fork, CUDA (RTX 3060 Laptop) | 2.7 s |
+| Guetzli, CPU | 27 s |
+
+### Why Guetzli when jpegli exists?
+
+For file size, it isn't worth it: **if you want the smallest standard JPEG,
+use jpegli.** It beat Guetzli on 57 of 58 images at equal quality, even when
+scored with the butteraugli version Guetzli itself optimizes, and it is about
+45× faster than Guetzli on a GPU. Guetzli's advantage over libjpeg only shows up
+on its own metric (about 5-10% on photos with a modern libjpeg-turbo, less than
+the 20-30% from 2017). On ssimulacra2 it produces larger files than libjpeg-turbo.
+
+This fork is still useful when:
+- an existing pipeline is built around Guetzli's output and must stay
+  byte-identical, but faster: 10× faster on a laptop GPU than on the CPU;
+- you research perceptual encoding: Guetzli is the clearest open
+  implementation of "search the encoding against a perceptual model", and
+  the GPU backends make experiments affordable.
 
 ## Quick Start
 
@@ -120,6 +163,7 @@ third_party/      Bundled: minilzo, OpenCL headers, CLI11, doctest
 external/         CMake superbuild for zlib, libpng, libtiff, libjpeg-turbo,
                   OpenCL ICD loader
 tests/            Smoke-test suite + sample images
+tools/benchmark/  Encoder comparison (corpus, sweep, report) behind docs/benchmarks.md
 .github/          CI/CD workflow
 ```
 
